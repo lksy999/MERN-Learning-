@@ -65,4 +65,39 @@ function isLoggedin(username){
 
 //... rest operatar and spread operator 
 
+function calculateCartprice(...prices){
+    return prices;
+}
+// //array me ye sab add ho jaenge
+// console.log(calculateCartprice(100,200,300,400,500));
 
+//how to pass an object in function
+
+const user = {
+    username : "lakshay",
+    email : "lakshaysharma999@gmail.com"
+};
+
+// function getUserDetails({username,email}){
+//     return `username is ${username} and email is ${email}`;
+// };
+//or u can do this way also
+
+function getUser(anyobject){
+    console.log(`username is ${anyobject.username} and email is ${anyobject.email}`);
+};
+
+// console.log(getUser(user));
+// console.log(getUserDetails(user)); 
+
+//how can we pass an array in function
+
+const newArray = [100,200,300];
+
+function getUserarray(getArray){
+    // console.log(`this is the index [1] of an array ${getArray[1]}`);
+    //or
+    return getArray[1];
+}
+
+console.log(getUserarray(newArray));
